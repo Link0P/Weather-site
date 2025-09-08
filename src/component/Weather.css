@@ -1,0 +1,102 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  background: linear-gradient(135deg, #eb2525, #06b5d4f7);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #111827;
+}
+
+/* Card Container */
+.weather-container {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 28px 24px;
+  text-align: center;
+  width: 360px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+.weather-container h1 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+/* Input */
+.weather-container input {
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  outline: none;
+  width: 100%;
+  margin-bottom: 14px;
+  font-size: 15px;
+  transition: border 0.2s ease, box-shadow 0.2s ease;
+}
+
+.weather-container input:focus {
+  border-color: #2564eb00;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+}
+
+/* Button */
+.weather-container button {
+  padding: 12px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #000000;
+  font-weight: 600;
+  font-size: 15px;
+  color: #ffffff;
+  transition: background 0.2s ease, transform 0.1s ease;
+  width: 100%;
+}
+
+.weather-container button:hover {
+  background: #1d4ed8;
+}
+
+.weather-container button:active {
+  transform: scale(0.98);
+}
+
+/* Result Section */
+.weather-container .result {
+  margin-top: 18px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #334155;
+}
+
+/* State Styles */
+.weather-container .loading {
+  color: #2563eb;
+  font-weight: 600;
+}
+
+.weather-container .error {
+  color: #dc2626;
+  font-weight: 600;
+}
+
+.weather-container .success {
+  color: #16a34a;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
